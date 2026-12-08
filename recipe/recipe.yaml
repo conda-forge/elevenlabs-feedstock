@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: elevenlabs
-  version: "2.81.0"
+  version: "2.82.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/elevenlabs-${{ version }}.tar.gz
-  sha256: c9904c72d1ee4c9fa282a936a47e4ef991f8e5a96a32331cb055cebccfcaa4ad
+  sha256: 126f04e57632ef823a0240a24308797b46b51ac1d2bfce258c1fdd16f4c6905e
 
 build:
   number: 0
